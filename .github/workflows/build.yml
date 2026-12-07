@@ -13,6 +13,9 @@ on:
 env:
   CLAZY_CHECKS: "level1"
 
+permissions:
+  contents: read
+
 jobs:
   build:
     if: "!contains(github.event.head_commit.message, 'ci skip')"
