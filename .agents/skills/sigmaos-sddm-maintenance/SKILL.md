@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sddm-maintenance
-description: Maintain SigmaOS-sddm (sigmaos): Maintain SigmaOS-sddm implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-sddm (sigmaos): Maintain SigmaOS-sddm implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-sddm Maintenance & Parity Skill
