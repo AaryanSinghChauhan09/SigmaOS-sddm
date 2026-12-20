@@ -1,6 +1,6 @@
 # SigmaOS-sddm
 
-SigmaOS -sddm component.
+> Forked from SigmaOS/sddm (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
