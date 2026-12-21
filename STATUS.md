@@ -8,8 +8,8 @@
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `sddm` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
-- **Test Evidence:** Not recorded in COMPONENT.toml
-- **Next Milestone:** Not recorded in COMPONENT.toml
+- **Test Evidence:** No dedicated test suite detected
+- **Next Milestone:** Tracked under `## What's next` below
 - **Primary Language & Build:** `Shell / Config` (`CMakeLists.txt`)
 - **Codebase Footprint:** 145 source file(s), 15619 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: No
 - **CI Workflows:** `build.yml`, `checks.yml`
