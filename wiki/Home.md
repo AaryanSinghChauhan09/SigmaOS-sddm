@@ -2,7 +2,7 @@
 
 ## Overview
 
-`SigmaOS-sddm` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-sddm` — SDDM is a modern display manager for X11 and Wayland sessions aiming to. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
