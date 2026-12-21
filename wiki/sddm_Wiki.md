@@ -1,6 +1,6 @@
 # SigmaOS-sddm Component Wiki
 
-SigmaOS SigmaOS-sddm component
+SDDM is a modern display manager for X11 and Wayland sessions aiming to
 
 ## Overview
 
