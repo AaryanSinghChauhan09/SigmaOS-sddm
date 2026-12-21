@@ -1,6 +1,6 @@
 [component]
 name = "sddm"
-description = "Sddm — component for SigmaOS"
+description = "SDDM is a modern display manager for X11 and Wayland sessions aiming to"
 id = "sigmaos-sddm"
 kind = "component"
 license = "GPL-3.0-or-later"
