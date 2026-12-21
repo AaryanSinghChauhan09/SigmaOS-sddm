@@ -1,7 +1,5 @@
 # fk-sddm
 
-> Forked from SigmaOS/sddm (MIT). See `SIGMAOS_FORK.md`.
-
 [![IRC Network](https://img.shields.io/badge/irc-freenode-blue.svg "IRC Freenode")](https://webchat.freenode.net/?channels=sddm)
 
 SDDM is a modern display manager for X11 and Wayland sessions aiming to

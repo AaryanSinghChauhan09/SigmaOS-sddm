@@ -1,7 +1,5 @@
 # SigmaOS-sddm
 
-> Forked from SigmaOS/sddm (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-sddm` is a SigmaOS component repository. It follows the fleet-wide
