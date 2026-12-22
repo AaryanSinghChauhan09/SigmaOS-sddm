@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS integration for SDDM display manager: package management, config deployment, and CLI helpers.
+- **Description:** SDDM display manager port — QtQuick greeter theming, auth daemon, and X11/Wayland session launch
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `sddm` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

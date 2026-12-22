@@ -1,6 +1,6 @@
 # SigmaOS-sddm Component Wiki
 
-SDDM is a modern display manager for X11 and Wayland sessions aiming to
+SDDM display manager port — QtQuick greeter theming, auth daemon, and X11/Wayland session launch
 
 ## Overview
 

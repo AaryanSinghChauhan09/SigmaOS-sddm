@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-sddm
-- **Description:** SDDM is a modern display manager for X11 and Wayland sessions aiming to
+- **Description:** SDDM display manager port — QtQuick greeter theming, auth daemon, and X11/Wayland session launch
 - **Implementation:** 1 shell script(s), ~79 LOC
 - **Language:** shell · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
