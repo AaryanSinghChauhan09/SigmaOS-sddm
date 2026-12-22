@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 1 shell script(s), ~79 LOC
 - **Language:** shell · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** docs: normalize fork attribution + refresh README/wiki identity (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** fix: declare GPL-2.0-or-later to match upstream sddm license (2026-12-22)
+- **Working tree:** clean
 
 ## Connection status
 
