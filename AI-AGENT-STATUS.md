@@ -12,7 +12,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Language:** shell · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** fix: declare GPL-2.0-or-later to match upstream sddm license (2026-12-22)
-- **Working tree:** clean
+- **Working tree:** 3 uncommitted change(s)
 
 ## Connection status
 
@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** —
+- **Provides:** sigmaos-sddm
 - **Depends on:** —
 
 ## What's next

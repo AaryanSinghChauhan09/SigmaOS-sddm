@@ -6,7 +6,7 @@ SDDM display manager port — QtQuick greeter theming, auth daemon, and X11/Wayl
 
 SigmaOS-sddm is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-sddm`
 
 **Depends on:** (none)
 
