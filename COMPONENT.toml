@@ -3,6 +3,7 @@ name = "SigmaOS-sddm"
 description = "SDDM display manager port — QtQuick greeter theming, auth daemon, and X11/Wayland session launch"
 id = "sigmaos-sddm"
 kind = "component"
+language = "shell"
 license = "GPL-2.0-or-later"
 
 [component.metadata]
