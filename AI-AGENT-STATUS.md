@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 1 shell script(s), ~79 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** chore(manifest): sync contract fields, test evidence, language (2026-12-23)
+- **Last commit:** docs: update AI agent status, skills, README, and wiki (2026-12-24)
 - **Working tree:** clean
 
 ## Connection status
